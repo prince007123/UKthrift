@@ -130,7 +130,7 @@ function submitOrder(e) {
   const msg = `*UKTHRIFT order request (demo checkout)*\n\n` + Cart.items.map(i => `• ${i.qty}× ${i.name} [${i.id}] — ${i.size} — ${fmt(i.price * i.qty)}`).join('\n') +
     `\n\nSubtotal: ${fmt(Cart.subtotal())}` + (Cart.discount() ? `\nCoupon ${Cart.coupon.code}: −${fmt(Cart.discount())}` : '') + `\n*Total: ${fmt(Cart.total())}*\n\n` +
     `Name: ${v('name')}\nPhone: ${v('phone')}\nAddress: ${v('address')}, ${v('city')}, ${v('state')} - ${v('pin')}`;
-  window.open(`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+  window.open(`https://wa.me/917668187737?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
   toast('Opening WhatsApp — nothing is saved on a server.'); $('#co').close();
 }
 
